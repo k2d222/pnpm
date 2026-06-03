@@ -1,0 +1,30 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  packages/bar:
+    dependencies:
+      foo:
+        specifier: workspace:*
+        version: link:../foo
+      uuid:
+        specifier: ^14.0.0
+        version: 14.0.0
+
+  packages/foo: {}
+
+packages:
+
+  uuid@14.0.0:
+    resolution: {integrity: sha512-Qo+uWgilfSmAhXCMav1uYFynlQO7fMFiMVZsQqZRMIXp0O7rR7qjkj+cPvBHLgBqi960QCoo/PH2/6ZtVqKvrg==}
+    hasBin: true
+
+snapshots:
+
+  uuid@14.0.0: {}
